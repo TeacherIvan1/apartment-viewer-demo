@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Apartment Viewer · The Grove</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23233f34' stroke-width='2' d='M2 2h20v20H2zM13 2v9h9M13 22v-6'/%3E%3C/svg%3E"
+    />
+    <script type="module" crossorigin src="./assets/index-BbijH23P.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-5JXdzDoY.css">
+  </head>
+  <body>
+    <main>
+      <section id="plano" aria-label="Plano del departamento">
+        <header>
+          <div class="brand">
+            <span data-icon="logo"></span>
+            <div>
+              <h1>Apartment Viewer</h1>
+              <p>The Grove <i></i> 97 m² <i></i> 2 dormitorios <i></i> 2 baños + aseo</p>
+            </div>
+          </div>
+          <div class="steps"><strong>Plano</strong><button id="toWalk">Walk</button></div>
+          <button id="info" class="outline" aria-label="Información y créditos">
+            <span data-icon="info"></span><span>Sobre el plano</span>
+          </button>
+        </header>
+        <div id="drawing" class="stage">
+          <svg id="plan" role="img" aria-label="Planta de dos dormitorios con balcón"></svg>
+          <small id="scale">Cotas aproximadas en metros</small>
+        </div>
+        <div class="bar" id="planbar">
+          <div class="tools">
+            <button id="furniture" aria-pressed="true"><span data-icon="sofa"></span>Muebles</button>
+            <button id="dims" aria-pressed="true"><span data-icon="ruler"></span>Cotas</button>
+          </div>
+          <button id="enter" class="primary">Entrar al departamento<span data-icon="down"></span></button>
+          <div class="tools zoom">
+            <button id="minus" aria-label="Alejar"><span data-icon="minus"></span></button>
+            <button id="percent" title="Centrar plano y restablecer el zoom">100%</button>
+            <button id="plus" aria-label="Acercar"><span data-icon="plus"></span></button>
+            <button id="fullPlan" aria-label="Pantalla completa del plano">
+              <span data-icon="full"></span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section id="walk" aria-label="Walk" tabindex="-1">
+        <header>
+          <div class="brand">
+            <span data-icon="logo"></span>
+            <div>
+              <h2>Apartment Viewer</h2>
+              <p>The Grove <i></i> Recorrido libre</p>
+            </div>
+          </div>
+          <div class="steps"><button id="tabPlan">Plano</button><strong>Walk</strong></div>
+          <button id="back" class="outline"><span data-icon="up"></span>Volver al plano</button>
+        </header>
+        <div id="stage" class="stage">
+          <canvas aria-label="Recorrido interactivo. Arrastra para mirar." tabindex="0"></canvas>
+          <div id="badge"><span data-icon="pin"></span><span id="here">Acceso</span></div>
+          <button id="fullWalk" aria-label="Pantalla completa del recorrido">
+            <span data-icon="full"></span>
+          </button>
+          <div id="stick" role="group" aria-label="Palanca táctil para caminar"><b></b></div>
+          <div id="load" role="status">Preparando el recorrido…</div>
+        </div>
+        <div class="bar" id="walkbar">
+          <div id="destinations">
+            <label id="rooms"
+              ><span data-icon="map"></span
+              ><select aria-label="Ir a un ambiente">
+                <option value="" disabled selected>Ambientes</option></select
+              ><span data-icon="chevron"></span
+            ></label>
+            <button id="outside" class="outline">
+              <span data-icon="building"></span><span>Ver entrada del edificio</span>
+            </button>
+          </div>
+          <label id="sun"
+            ><span data-icon="sun"></span
+            ><input type="range" id="time" aria-label="Hora" min="6" max="22" value="17" step=".25" /><output
+              for="time"
+              >17:00</output
+            ></label
+          >
+          <div id="music">
+            <button id="sound" aria-pressed="false">
+              <span data-icon="muted"></span><span>Activar música</span>
+            </button>
+            <input aria-label="Volumen de música" type="range" min="0" max="100" value="40" id="volume" />
+          </div>
+        </div>
+        <small id="hint"></small>
+      </section>
+    </main>
+    <dialog>
+      <h2>The Grove</h2>
+      <p>
+        Adaptación del
+        <a
+          href="https://commons.wikimedia.org/wiki/File:The_Grove_Floorplan_2_Bedroom_Flat_97_Sqm.jpg"
+          target="_blank"
+          rel="noopener"
+          >plano de 97 m² de Rockwell Land</a
+        >. El dibujo y su reconstrucción se distribuyen bajo
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener"
+          >CC BY-SA 4.0</a
+        >.
+      </p>
+      <p>
+        Las cotas se estimaron a partir de la superficie publicada. Los acabados, la iluminación y el edificio
+        son interpretaciones para esta visita. La entrada del edificio es una vista conceptual independiente.
+      </p>
+      <p>
+        Texturas de
+        <a href="https://polyhaven.com/license" target="_blank" rel="noopener">Poly Haven</a> (CC0). Música
+        original para el recorrido, "Luz de tarde" (CC0).
+        <a href="./credits.txt" target="_blank" rel="noopener">Créditos y licencias</a>.
+      </p>
+      <form method="dialog"><button class="primary">Cerrar</button></form>
+    </dialog>
+  </body>
+</html>

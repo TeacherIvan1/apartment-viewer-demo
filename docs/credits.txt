@@ -1,0 +1,64 @@
+Apartment Viewer — The Grove
+
+The plan and its 3D adaptation are based on “The Grove Floorplan 2 Bedroom Flat 97 Sqm” by Rockwell Land.
+https://commons.wikimedia.org/wiki/File:The_Grove_Floorplan_2_Bedroom_Flat_97_Sqm.jpg
+Original and adapted plan, including its model and renderings: CC BY-SA 4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+Changes include Spanish labels, scaling from the declared floor area, redrawing and modeling the apartment, interpreted fittings, furniture, surfaces, and an illustrative building exterior. No endorsement by the original author is implied. Dimensions are estimates.
+
+Textures from Poly Haven, CC0 1.0 (https://polyhaven.com/license)
+Kloppenheim 06 by Greg Zaal, converted to JPEG: https://polyhaven.com/a/kloppenheim_06
+Wood Floor Deck by Dimitrios Savva, retiled and tinted: https://polyhaven.com/a/wood_floor_deck
+
+Music: “Luz de tarde”, original composition and synthesizer arrangement created for Apartment Viewer, 2026. Rendered locally with Web Audio. No recordings or third-party samples. To the extent applicable, this music is dedicated to the public domain under CC0 1.0.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Three.js and Vite runtime license notices follow.
+
+The MIT License
+
+Copyright © 2010-2025 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+# Vite core license
+Vite is released under the MIT license:
+
+MIT License
+
+Copyright (c) 2019-present, VoidZero Inc. and Vite contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
